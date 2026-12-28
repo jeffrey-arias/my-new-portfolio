@@ -18,7 +18,11 @@
       "startDate": "2026",
       "description": "Templi's internal operations platform, grown out of the Proofing App, that runs every order from intake to delivery. It covers multi-option proofing, vendor POs and bills, QuickBooks-linked invoices, per-order profit margins and a Profitability report. It also handles SF Express warehousing (inbound kits, ASNs, outbound and transport orders) and a Page Publisher for the storefront blog. Agentic Workflows use LangGraph agents with human-in-the-loop approvals through CopilotKit, and their runs are saved in MongoDB.",
       "images": [
-        "images/projects/templi-orders-engine/orders-engine.svg"
+        "images/projects/templi-orders-engine/orders-engine.svg",
+        "images/projects/templi-orders-engine/oe-orders-board.png",
+        "images/projects/templi-orders-engine/oe-order-overview.png",
+        "images/projects/templi-orders-engine/oe-order-artwork-proofs.png",
+        "images/projects/templi-orders-engine/oe-reports-on-time-delivery.png"
       ],
       "role": "Full-stack / AI Engineer",
       "url": "https://templi.com",
