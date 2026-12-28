@@ -169,7 +169,7 @@
         "images/projects/templi/5.png",
         "images/projects/templi/6.png"
       ],
-      "role": "Front-end developer",
+      "role": "Full-stack developer / AI developer",
       "url": "https://templi.com",
       "technologies": [
         { "class": "devicon-react-plain", "name": "React" },
@@ -624,7 +624,7 @@
   "experience": [
     {
       "company": "Templi",
-      "title": "Front-end Developer",
+      "title": "Full-stack Developer / AI Developer",
       "years": "03.2023 - present",
       "mainTech": [
         "React",
