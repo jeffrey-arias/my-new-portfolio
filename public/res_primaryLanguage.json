@@ -96,6 +96,7 @@
       "startDate": "2026",
       "description": "An internal design and content proofing/review tool built for Templi, letting stakeholders review, annotate, and approve design and content proofs before they go live. Integrates with Gorgias for support context and Trello for task tracking.",
       "images": [
+        "images/projects/templi-proofing-app/cover-templi-proofing-app.svg",
         "images/projects/templi-proofing-app/proof-review.png",
         "images/projects/templi-proofing-app/dashboard-active-proofs.png",
         "images/projects/templi-proofing-app/proof-detail.png",
@@ -121,6 +122,7 @@
       "startDate": "2025",
       "description": "A secure, professional online community platform for verified medical professionals. Features include clinical case discussions with strict anonymization, research and guideline sharing, cross-specialty networking, and collaboration on education and medical initiatives.",
       "images": [
+        "images/projects/meddigest/cover-meddigest-llc.svg",
         "images/projects/meddigest/landing.png",
         "images/projects/meddigest/wd1.png",
         "images/projects/meddigest/wd2.png"
@@ -155,6 +157,7 @@
       "startDate": "2023",
       "description": "E-commerce and B2B Marketplace platform, optimized for performance and SEO",
       "images": [
+        "images/projects/templi/cover-templi.svg",
         "images/projects/templi/landing.png",
         "images/projects/templi/1.png",
         "images/projects/templi/2.png",
@@ -188,6 +191,7 @@
       "startDate": "2022",
       "description": "Hygraph is the next generation GraphQL-Native Federated Content Platform.",
       "images": [
+        "images/projects/hygraph/cover-hygraph.svg",
         "images/projects/hygraph/landing.png",
         "images/projects/hygraph/p1.png",
         "images/projects/hygraph/p2.png",
@@ -215,6 +219,7 @@
       "startDate": "2021",
       "description": "Cloud resource monitoring App, monitors your cloud consumption costs and looks for cost-saving opportunities.",
       "images": [
+        "images/projects/cloudmonitorai/cover-cloudmonitor-ai.svg",
         "images/projects/cloudmonitorai/landing.png",
         "images/projects/cloudmonitorai/p1.png",
         "images/projects/cloudmonitorai/p2.png",
@@ -244,6 +249,7 @@
       "startDate": "2021",
       "description": "A mobile and web social media platform for cooks and users to share culinary recipes and experiences. This is a startup company.",
       "images": [
+        "images/projects/theplate/cover-the-plate.svg",
         "images/projects/theplate/landing.png",
         "images/projects/theplate/p1.png",
         "images/projects/theplate/p2.png",
@@ -269,6 +275,7 @@
       "startDate": "2021",
       "description": "A mental health and well being tracking and consultation platform for patients, clinicians and organizations.",
       "images": [
+        "images/projects/innowell/cover-innowell.svg",
         "images/projects/innowell/landing.png",
         "images/projects/innowell/p1.png",
         "images/projects/innowell/p2.png",
@@ -295,6 +302,7 @@
       "startDate": "2019",
       "description": "A mobile wallet and muti-tier payment platform. This is a startup company.",
       "images": [
+        "images/projects/starpay/cover-starpay.svg",
         "images/projects/starpay/landing.png",
         "images/projects/starpay/p1.png",
         "images/projects/starpay/p2.png",
@@ -322,7 +330,7 @@
       "title": "Wells Fargo DMT",
       "startDate": "2015",
       "description": "A task management and custom workflow supervision web application.",
-      "images": ["images/projects/wellsfargo/landing.png"],
+      "images": ["images/projects/wellsfargo/cover-wells-fargo-dmt.svg","images/projects/wellsfargo/landing.png"],
       "role": "Sr. Full-stack developer",
       "url": "https://www.wellsfargo.com/",
       "technologies": [
@@ -343,7 +351,7 @@
       "title": "INFOR WS Security",
       "startDate": "2014",
       "description": "Webservices security layer for REST and SOAP",
-      "images": ["images/projects/cmd/cmd.jpeg"],
+      "images": ["images/projects/cmd/cover-infor-ws-security.svg","images/projects/cmd/cmd.jpeg"],
       "role": "Lead Full-stack developer",
       "technologies": [
         { "class": "devicon-java-plain", "name": "Java/JEE" },
@@ -358,6 +366,7 @@
       "startDate": "2010",
       "description": "A cost forecasting, budgeting and planning web application",
       "images": [
+        "images/projects/infor/cover-infor-b-p.svg",
         "images/projects/infor/1.png",
         "images/projects/infor/2.png",
         "images/projects/infor/3.png"
@@ -381,7 +390,7 @@
       "title": "Database Migrate",
       "startDate": "2009",
       "description": "Database migration tool for Oracle, MS SQL Server and MySQL",
-      "images": ["images/projects/cmd/cmd.jpeg"],
+      "images": ["images/projects/cmd/cover-database-migrate.svg","images/projects/cmd/cmd.jpeg"],
       "role": "Software Developer",
       "technologies": [
         { "class": "devicon-java-plain", "name": "Java" },
@@ -394,7 +403,7 @@
       "title": "EngageOne",
       "startDate": "2008",
       "description": "In-demand document designing, management, delivery and workflow supervision tool.",
-      "images": ["images/projects/engageone/1.jpeg"],
+      "images": ["images/projects/engageone/cover-engageone.svg","images/projects/engageone/1.jpeg"],
       "role": "Software Developer",
       "url": "https://www.pitneybowes.com/us",
       "technologies": [
@@ -418,7 +427,7 @@
       "title": "Solegy VOIP",
       "startDate": "2007",
       "description": "Hosted VoIP infrastructure and software platform to quickly and easily manage and deploy new applications and back-office services.",
-      "images": ["images/projects/solegy/1.png"],
+      "images": ["images/projects/solegy/cover-solegy-voip.svg","images/projects/solegy/1.png"],
       "role": "Jr. Software Developer",
       "url": "https://download.cnet.com/developer/solegy/i-6289633",
       "technologies": [
