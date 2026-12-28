@@ -14,6 +14,84 @@
   },
   "projects": [
     {
+      "title": "Templi Orders Engine",
+      "startDate": "2026",
+      "description": "Templi's internal operations platform, grown out of the Proofing App, that runs every order from intake to delivery. It covers multi-option proofing, vendor POs and bills, QuickBooks-linked invoices, per-order profit margins and a Profitability report. It also handles SF Express warehousing (inbound kits, ASNs, outbound and transport orders) and a Page Publisher for the storefront blog. Agentic Workflows use LangGraph agents with human-in-the-loop approvals through CopilotKit, and their runs are saved in MongoDB.",
+      "images": [
+        "images/projects/templi-orders-engine/orders-engine.svg"
+      ],
+      "role": "Full-stack / AI Engineer",
+      "url": "https://templi.com",
+      "technologies": [
+        { "class": "devicon-react-plain", "name": "React" },
+        { "class": "devicon-nextjs-original-wordmark", "name": "NextJS" },
+        { "class": "devicon-typescript-plain", "name": "TypeScript" },
+        { "class": "devicon-tailwindcss-plain", "name": "Tailwind" },
+        { "class": "devicon-postgresql-plain", "name": "PostgreSQL" },
+        { "class": "devicon-mongodb-plain", "name": "MongoDB" },
+        { "class": "devicon-googlecloud-plain", "name": "LangGraph" },
+        { "name": "CopilotKit" },
+        { "name": "Anthropic Claude API" },
+        { "class": "devicon-magento-original", "name": "Magento2" },
+        { "class": "devicon-railway-plain", "name": "Railway" },
+        { "class": "devicon-github-original", "name": "GitHub" }
+      ]
+    },
+    {
+      "title": "Templi CRM",
+      "startDate": "2026",
+      "description": "A CRM module inside the Orders Engine that gives one view of Customers, Vendors and Sales, built directly from live Orders Engine order data so there is no separate system to keep in sync. It is part of Templi's 'one brain, one CRM, one OE' consolidation plan.",
+      "images": [
+        "images/projects/templi-orders-engine/crm.svg"
+      ],
+      "role": "Full-stack Developer",
+      "url": "https://templi.com",
+      "technologies": [
+        { "class": "devicon-react-plain", "name": "React" },
+        { "class": "devicon-nextjs-original-wordmark", "name": "NextJS" },
+        { "class": "devicon-typescript-plain", "name": "TypeScript" },
+        { "class": "devicon-tailwindcss-plain", "name": "Tailwind" },
+        { "class": "devicon-postgresql-plain", "name": "PostgreSQL" },
+        { "class": "devicon-magento-original", "name": "Magento2" }
+      ]
+    },
+    {
+      "title": "OE CMS",
+      "startDate": "2026",
+      "description": "An in-house headless CMS built into the Orders Engine and modeled on Hygraph's schema/content split. It supports projects, schema models, content entries, API keys and origin allow/block lists, and serves content through a public endpoint. I migrated the live homepage content into it and moved the Next.js storefront onto it, which let Templi remove Hygraph entirely.",
+      "images": [
+        "images/projects/templi-orders-engine/cms.svg"
+      ],
+      "role": "Full-stack Developer",
+      "url": "https://templi.com",
+      "technologies": [
+        { "class": "devicon-react-plain", "name": "React" },
+        { "class": "devicon-nextjs-original-wordmark", "name": "NextJS" },
+        { "class": "devicon-typescript-plain", "name": "TypeScript" },
+        { "class": "devicon-postgresql-plain", "name": "PostgreSQL" },
+        { "class": "devicon-graphql-plain", "name": "GraphQL" },
+        { "class": "devicon-tailwindcss-plain", "name": "Tailwind" }
+      ]
+    },
+    {
+      "title": "Shipping Costs",
+      "startDate": "2026",
+      "description": "A UPS bill importer that matches real carrier charges to each order and runs them through review and approval, guided by rules. Reviewers see what the order's profit would be before approving. 'Approve all matches' shows a summary of any warnings first, and each approved cost goes straight onto the order, updating its profitability and the Profitability report.",
+      "images": [
+        "images/projects/templi-orders-engine/shipping-costs.svg"
+      ],
+      "role": "Full-stack Developer",
+      "url": "https://templi.com",
+      "technologies": [
+        { "class": "devicon-react-plain", "name": "React" },
+        { "class": "devicon-nextjs-original-wordmark", "name": "NextJS" },
+        { "class": "devicon-typescript-plain", "name": "TypeScript" },
+        { "class": "devicon-postgresql-plain", "name": "PostgreSQL" },
+        { "class": "devicon-tailwindcss-plain", "name": "Tailwind" },
+        { "class": "devicon-railway-plain", "name": "Railway" }
+      ]
+    },
+    {
       "title": "Templi Proofing App",
       "startDate": "2026",
       "description": "An internal design and content proofing/review tool built for Templi, letting stakeholders review, annotate, and approve design and content proofs before they go live. Integrates with Gorgias for support context and Trello for task tracking.",
