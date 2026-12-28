@@ -78,7 +78,10 @@
       "startDate": "2026",
       "description": "A UPS bill importer that matches real carrier charges to each order and runs them through review and approval, guided by rules. Reviewers see what the order's profit would be before approving. 'Approve all matches' shows a summary of any warnings first, and each approved cost goes straight onto the order, updating its profitability and the Profitability report.",
       "images": [
-        "images/projects/templi-orders-engine/shipping-costs.svg"
+        "images/projects/templi-orders-engine/shipping-costs.svg",
+        "images/projects/templi-orders-engine/shipping-costs-import-ups-bill.png",
+        "images/projects/templi-orders-engine/shipping-costs-invoice-review.png",
+        "images/projects/templi-orders-engine/shipping-costs-approval-queue.png"
       ],
       "role": "Full-stack Developer",
       "url": "https://templi.com",
