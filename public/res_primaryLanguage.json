@@ -60,7 +60,10 @@
       "startDate": "2026",
       "description": "An in-house headless CMS built into the Orders Engine and modeled on Hygraph's schema/content split. It supports projects, schema models, content entries, API keys and origin allow/block lists, and serves content through a public endpoint. I migrated the live homepage content into it and moved the Next.js storefront onto it, which let Templi remove Hygraph entirely.",
       "images": [
-        "images/projects/templi-orders-engine/cms.svg"
+        "images/projects/templi-orders-engine/cms.svg",
+        "images/projects/templi-orders-engine/cms-schema.png",
+        "images/projects/templi-orders-engine/cms-models.png",
+        "images/projects/templi-orders-engine/cms-content.png"
       ],
       "role": "Full-stack Developer",
       "url": "https://templi.com",
