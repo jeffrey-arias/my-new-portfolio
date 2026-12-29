@@ -460,6 +460,7 @@
       "role": "Full-stack Developer & AI Engineer",
       "images": [
         "images/projects/ai-portfolio/cover-ai-portfolio.svg",
+        "images/projects/ai-portfolio/chat-dark.png",
         "images/projects/ai-portfolio/landing.png",
         "images/projects/ai-portfolio/chat.png"
       ],
@@ -485,6 +486,7 @@
       "description": "A Pokémon GO–inspired Pokédex web app built with React, Vite, and Apollo GraphQL. Features a teal GO-style UI, responsive 4-column grid, live Pokémon search, typewriter animation on detail cards, and an AI-powered chat assistant called Professor Claude — a Claude-backed agent scoped strictly to Pokémon knowledge via a server-side system prompt. Backend API deployed as a Vercel serverless function.",
       "role": "Full-stack Developer & AI Integrations",
       "images": [
+        "images/projects/my-pokedex-with-ai/cover-pokedex-go-ai.svg",
         "images/projects/my-pokedex-with-ai/landing.png",
         "images/projects/my-pokedex-with-ai/1.png",
         "images/projects/my-pokedex-with-ai/2.png",
@@ -531,6 +533,7 @@
       "description": "Personal developer portfolio refactored from a Create React App class-component setup to a fully modern stack. Features light/dark theme, scroll-reveal animations, project modals with image sliders, vertical timeline experience section, and automated CI/CD deployment via GitHub Actions to GitHub Pages.",
       "role": "Front-end Developer",
       "images": [
+        "images/projects/my-new-portfolio/cover-my-portfolio.svg",
         "images/projects/my-new-portfolio/dark.png",
         "images/projects/my-new-portfolio/light.png"
       ],
@@ -549,6 +552,7 @@
       "description": "My mobile native version of Uber. Uses GCP APIs for map-related functionalities.",
       "role": "Mobile developer",
       "images": [
+        "images/projects/uberclone/cover-react-native-uber.svg",
         "images/projects/uberclone/1p.png",
         "images/projects/uberclone/1.png",
         "images/projects/uberclone/2.png",
@@ -571,6 +575,7 @@
       "description": "This app highlights that modern responsive applications can still be built using basic ES6 Javascript, CSS3 and HTML5. There are no external libraries or frameworks used to build this webapp. This webapp is designed to maximize SEO compliance and performance",
       "role": "Front-end developer",
       "images": [
+        "images/projects/vanilla/cover-vanilla-js-webapp.svg",
         "images/projects/vanilla/1.png",
         "images/projects/vanilla/2.png"
       ],
@@ -589,6 +594,7 @@
       "description": "My own web app version of the famous Pokedex. Uses Apollo-GraphQL to retrieve data from a public API.",
       "role": "Front-end developer",
       "images": [
+        "images/projects/pokedex/cover-react-graphql-pokedex.svg",
         "images/projects/pokedex/p1.png",
         "images/projects/pokedex/p2.png"
       ],
@@ -607,6 +613,7 @@
       "startDate": "2020",
       "description": "A responsive Typescript app that implements server-side rendering through NextJS.",
       "images": [
+        "images/projects/woof/cover-react-nextjs-woof-app.svg",
         "images/projects/woof/p1.png",
         "images/projects/woof/p2.png",
         "images/projects/woof/p3.png",
@@ -636,7 +643,7 @@
       "startDate": "2018",
       "description": "A React responsive web application that pulls data from a Java-Spring Boot REST API and renders a multi-tier graphical interface. Also has an export to PDF function",
       "images": [
-        "images/projects/xlsmerger/p1.png",
+        "images/projects/xlsmerger/cover-react-redux-xls-merger.svg",
         "images/projects/xlsmerger/p1.png",
         "images/projects/xlsmerger/p2.png"
       ],
