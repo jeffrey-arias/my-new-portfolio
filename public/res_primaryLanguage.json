@@ -454,6 +454,32 @@
   ],
   "mini_projects": [
     {
+      "title": "AI Portfolio",
+      "startDate": "2026",
+      "description": "An AI agent that answers recruiters' and clients' questions about my experience, projects and stack, grounded in my own knowledge base instead of guesses. A LangGraph retrieve-and-grade loop pulls chunks from ChromaDB (Vertex AI text-embedding-005), a fast Claude Haiku model grades their relevance, and Claude Opus streams the final answer over SSE with source citations. A layered spam guard (rate limits, heuristics and an AI classifier) warns, redirects off-topic questions and blocks abusers after repeated strikes. The FastAPI backend runs on Google Cloud Run, deployed by GitHub Actions with keyless Workload Identity Federation; the Next.js frontend deploys on Vercel.",
+      "role": "Full-stack Developer & AI Engineer",
+      "images": [
+        "images/projects/ai-portfolio/cover-ai-portfolio.svg",
+        "images/projects/ai-portfolio/landing.png",
+        "images/projects/ai-portfolio/chat.png"
+      ],
+      "url": "https://my-ai-portfolio-sigma-seven.vercel.app",
+      "technologies": [
+        { "class": "devicon-python-plain", "name": "Python" },
+        { "class": "devicon-fastapi-plain", "name": "FastAPI" },
+        { "name": "Anthropic Claude API" },
+        { "name": "LangGraph" },
+        { "name": "ChromaDB" },
+        { "class": "devicon-googlecloud-plain", "name": "Vertex AI" },
+        { "class": "devicon-googlecloud-plain", "name": "Cloud Run" },
+        { "class": "devicon-nextjs-original-wordmark", "name": "Next.js 16" },
+        { "class": "devicon-tailwindcss-plain", "name": "Tailwind CSS" },
+        { "class": "devicon-docker-plain", "name": "Docker" },
+        { "class": "devicon-github-original", "name": "GitHub Actions" },
+        { "class": "devicon-vercel-original", "name": "Vercel" }
+      ]
+    },
+    {
       "title": "Pokedex Go AI+",
       "startDate": "2025",
       "description": "A Pokémon GO–inspired Pokédex web app built with React, Vite, and Apollo GraphQL. Features a teal GO-style UI, responsive 4-column grid, live Pokémon search, typewriter animation on detail cards, and an AI-powered chat assistant called Professor Claude — a Claude-backed agent scoped strictly to Pokémon knowledge via a server-side system prompt. Backend API deployed as a Vercel serverless function.",
