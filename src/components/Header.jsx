@@ -87,6 +87,30 @@ export default function Header({ basicInfo }) {
             </a>
           ))}
         </div>
+
+        {/* AI agent CTA */}
+        <a
+          href="https://my-ai-portfolio-sigma-seven.vercel.app"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="ai-cta group inline-flex items-center gap-3 mt-8 px-6 py-3 rounded-full font-semibold text-base md:text-lg"
+          style={{
+            color: '#fff',
+            background: 'linear-gradient(90deg, #339acc, #7c3aed, #339acc)',
+            backgroundSize: '200% 100%',
+            boxShadow: isDark
+              ? '0 0 24px rgba(124,58,237,0.45)'
+              : '0 8px 24px rgba(51,154,204,0.35)',
+          }}
+        >
+          <Icon icon="mdi:robot-happy-outline" style={{ fontSize: '1.6rem' }} />
+          <span>Ask my AI Agent about Jeff</span>
+          <Icon
+            icon="mdi:sparkles"
+            className="transition-transform duration-300 group-hover:rotate-12 group-hover:scale-125"
+            style={{ fontSize: '1.25rem' }}
+          />
+        </a>
       </div>
 
       {/* Theme toggle — fixed bottom right */}
@@ -116,6 +140,18 @@ export default function Header({ basicInfo }) {
         @keyframes pulse {
           from { transform: scale(1); opacity: 0.08; }
           to { transform: scale(1.15); opacity: 0.15; }
+        }
+        .ai-cta {
+          animation: aiShimmer 4s linear infinite;
+          transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .ai-cta:hover { transform: translateY(-2px) scale(1.03); }
+        @keyframes aiShimmer {
+          from { background-position: 0% 50%; }
+          to { background-position: 200% 50%; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .ai-cta { animation: none; }
         }
         @keyframes bounce {
           0%, 100% { transform: translateX(-50%) translateY(0); }
